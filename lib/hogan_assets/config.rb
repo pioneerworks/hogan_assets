@@ -117,7 +117,7 @@ module HoganAssets
     end
 
     def yml_exists?
-      File.exists? yml_path
+      File.exist? yml_path
     end
 
     private
